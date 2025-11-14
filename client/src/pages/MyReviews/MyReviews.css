@@ -1,0 +1,79 @@
+.my-reviews-container {
+    padding: 30px 60px;
+  }
+  
+  .my-reviews-container h1 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 30px;
+  }
+  
+  .review-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px 25px;
+    margin-bottom: 25px;
+    background: white;
+  }
+  
+  .movie-title {
+    display: flex;
+    align-items: center;
+    font-size: 22px;
+    font-weight: bold;
+  }
+  
+  .rating-badge {
+    background-color: #0d6efd;
+    color: white;
+    padding: 3px 8px;
+    font-size: 14px;
+    border-radius: 4px;
+    margin-left: 10px;
+  }
+  
+  .review-text {
+    margin-top: 10px;
+    font-size: 16px;
+  }
+  
+  .updated-date {
+    margin-top: 15px;
+    font-size: 14px;
+    color: gray;
+  }
+  
+  .btn-row {
+    margin-top: 15px;
+  }
+  
+  .edit-btn,
+  .share-btn,
+  .delete-btn {
+    padding: 6px 14px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-right: 8px;
+  }
+  
+  .edit-btn {
+    background-color: #0d6efd;
+    color: white;
+  }
+  
+  .share-btn {
+    background-color: #198754;
+    color: white;
+  }
+  
+  .delete-btn {
+    background-color: #dc3545;
+    color: white;
+  }
+  
+  .delete-btn:hover {
+    background-color: #b02a37;
+  }
+  
